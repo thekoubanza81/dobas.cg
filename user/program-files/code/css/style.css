@@ -1,0 +1,243 @@
+:root {
+    --blue: #007aac;
+    --black-bg: #121212;
+    --light-grey : #e0e0e0;
+    --medium-grey : #8a8a8a;
+    --dark-grey : #424242;
+}
+
+* {
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+    transition: all .2s ease;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--blue);
+    border-radius: 2px;
+    transition: all .2s ease;
+}
+
+::-webkit-scrollbar-track {
+    background-color: transparent;
+    border-radius: 2px;
+}
+
+/* ::-webkit-scrollbar-button {
+    background-color: var(--blue);
+    height: 4px;
+    width: 4px;
+    border-radius: 40%;
+    display: none;
+} */
+
+::-webkit-scrollbar-track-piece {
+    background-color: var(--light-grey);
+}
+
+::-webkit-file-upload-button {
+    background-color: var(--blue);
+    padding: 5px 15px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    transform: translateY(3px);
+}
+
+* {
+    /* z-index: 6; */
+    user-select: none;
+    outline: none;
+}
+
+*::selection {
+    color: white;
+    background-color: var(--blue);
+    /* color: var(--blue);
+    background-color: white; */
+}
+
+body {
+    margin: 0;
+    border: 0;
+    background-color: whitesmoke;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+.user-main {
+    padding: 0 2% 3% 2%;
+}
+
+.user-main h4 {
+    font-size: 2rem;
+    text-align: center;
+    margin: 10px;
+    color: var(--blue);
+}
+
+.user-main .flex {
+    display: flex;
+}
+
+.user-main .flex > .left {
+    width: 50%;
+    /* overflow-x: scroll; */
+    height: auto;
+}
+
+.user-main .flex .right {
+    width: 50%;
+    height: auto;
+}
+
+.user-main h5 {
+    font-size: 1.6rem;
+    color: var(--blue);
+    margin: 10px 0 5px 0;
+}
+
+.user-main h6 {
+    font-size: 1.4rem;
+    margin: 10px 0 5px 0;
+    color: var(--blue);
+}
+
+.user-main .big-paragraph {
+    font-size: 1.2rem;
+    text-align: justify;
+}
+
+.user-main a {
+    text-decoration: none;
+    color: var(--blue);
+}
+
+.user-main a:hover {
+    text-decoration: underline;
+}
+
+.user-main hr {
+    background-color: #ddd;
+    height: .5px;
+}
+
+.user-main {
+    > .flex {
+        gap: 1rem;
+
+        > .left, .right {
+            /* background-color: white; */
+            border-radius: 10px;
+            /* box-shadow: -3px -1px 5px #ddd; */
+            padding: 1%;
+            height: unset;
+            
+            .middle {
+                b {
+                    color: var(--blue);
+                }
+            }
+
+            .call-to-action {
+                a {
+                    background: var(--blue);
+                    color: white;
+                    font-weight: bold;
+                    border-radius: 5px;
+                    padding: 5px;
+                    text-decoration: none;
+                }
+            }
+        }
+        > .left {
+            > .top {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 2rem;
+
+                svg {
+                width: 80px;
+                height: 80px;
+                color: var(--blue);
+                }
+                
+                p {
+                    font-weight: bold;
+                    font-size: 1.5rem;
+                    color: var(--blue);
+                }
+            }
+
+            > p {
+                font-weight: bold;
+                font-size: 1.5rem;
+            }
+            .middle {
+                > .progression-bar {
+                    background-color: #ddd;
+                    height: 25px;
+                    border-radius: 5px;
+
+                    > .progression {
+                        background-color: var(--blue);
+                        width: 10%;
+                        height: 25px;
+                        border-radius: 5px;
+                    }
+                }
+                p {
+                    span.complete {
+                        color: green;
+                    }
+                    span.incomplete {
+                        color: tomato;
+                    }
+                }
+            }
+        }
+        .right {
+            > p {
+                font-weight: bold;
+                font-size: 1.5rem;
+            }
+            .middle {
+                > .progression-bar {
+                    background-color: #ddd;
+                    height: 25px;
+                    border-radius: 5px;
+
+                    > .progression {
+                        background-color: var(--blue);
+                        width: 10%;
+                        height: 25px;
+                        border-radius: 5px;
+                    }
+                }
+                p {
+                    span.complete {
+                        color: green;
+                    }
+                    span.incomplete {
+                        color: tomato;
+                    }
+                }
+            }
+        }
+    }
+
+    button {
+        cursor: pointer;
+    }
+    
+    button:active {
+        transform: scale(1, 1);
+    }
+}
+

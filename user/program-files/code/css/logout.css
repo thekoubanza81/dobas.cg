@@ -1,0 +1,38 @@
+.logout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.logout-box {
+    background-color: white;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    box-shadow: var(--box-shadow);
+    padding: 4rem;
+    text-align: center;
+    width: 25rem;
+    min-height: 14rem;
+    margin: 10px;
+    box-shadow: 5px 5px 5px #ddd;
+}
+
+.logout-box > h5 {
+    color: black;
+    margin: 40px;
+}
+
+.logout-box div {
+    display: flex;
+    gap: 10px;
+}
+
+.logout-box input[type=submit]:not(:last-child) {
+    background-color: tomato;
+}
+
+.logout-box input[type=submit] {
+    width: 50%;
+}

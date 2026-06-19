@@ -1,0 +1,267 @@
+.formular {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.formular form {
+    width: 100%;
+}
+
+.formular .form-lign {
+    /* display: flex; */
+    gap: 50px;
+}
+
+.form-page-content {
+    display: flex;
+    gap: 20px;
+    margin: 40px 0 0 0;
+    /* width: 100vw; */
+}
+
+.form-page-content .image {
+    width: 50%;
+    transform: translateY(-265px);
+}
+
+/* .form-page-content .image >  {
+    width: 50%;
+    transform: translateY(-265px);
+} */
+
+.form-page-content .img {
+    border-radius: 10px;
+    width: 100%;
+    /* height: 100%; */
+}
+
+.form-page-content .form {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 50%;
+}
+
+.signup-main, .login-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user-main form > .form-message {
+    width: 90%;
+    height: 40px;
+    padding: 0;
+    margin: 0 2rem 1rem 2rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.user-main form > .form-message.success {
+    background-color: var(--blue);
+}
+
+.user-main form > .form-message.failure {
+    background-color: tomato;
+}
+
+.user-main .form-message > span {
+    padding: 0 10px;
+    color: white;
+}
+
+.user-main .form-message > span ~ span {
+    color: white;
+    font-weight: bold;
+    padding: 0 10px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    /* border: 3px solid white; */
+}
+
+.user-main form > .form-message span {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.user-main form {
+    /* text-align: center; */
+    padding: 0 2rem 0 2rem;
+    text-align: center;
+    max-width: 505.81px;
+    /* border: 1px solid black; */
+}
+
+.user-main form .lefter {
+    width: 100%;
+    text-align: left;
+    padding: 0 0 0 15px;
+}
+
+.user-main form .lefter.advice {
+    color: var(--medium-grey);
+}
+
+.user-main input[type=text],
+.user-main input[type=tel],
+.user-main input[type=email],
+.user-main input[type=password],
+.user-main input[type=file],
+.user-main input[type=date],
+.user-main input[type=time],
+.user-main input[type=datetime],
+.user-main input[type=number],
+select,
+textarea {
+    min-height: 30px;
+    background-color: white;
+    border: none;
+    border-bottom: 2px solid var(--medium-grey);
+    padding: 5px 5px;
+    width: 92%;
+    margin: 4px 0 15px 0;
+    font-weight: sans-serif;
+    outline: none;
+}
+
+textarea, input[name=answer], .big-input {
+    min-height: 300px;
+}
+
+select {
+    height: 40px;
+    /* margin: 0; */
+    color: var(--medium-grey);
+}
+
+select option {
+    margin: 5px 0 5px 0;
+    color: black;
+    height: 30px;
+}
+
+option[value=""][disabled] {
+    display: none;
+    color: var(--medium-grey);
+}
+
+select option:hover {
+    background-color: var(--blue);
+    color: var(--medium-grey);
+}
+
+.user-main hr {
+}
+
+select option:not(:last-child) {
+    border-bottom: 1px solid var(--medium-grey);
+}
+
+.user-main .buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(40%, 1fr));
+    gap: .1rem;
+    align-items: flex-start;
+
+    * {
+        /* width: 25%; */
+        width: unset;
+    }
+}
+
+.user-main input[type=submit],
+.user-main input[type=reset],
+.user-main button[type=submit],
+.user-main button[type=reset],
+.user-main .button {
+    background-color: var(--blue);
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    min-width: 100%;
+    /* min-width: 31%; */
+    /* width: 2rem; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.user-main input[name=update],
+.user-main button[name=update] {
+    background-color: var(--medium-grey);
+    color: white;
+    color: black;
+    background-color: #ddd;
+}
+
+.user-main input[name=delete],
+.user-main button[name=delete] {
+    background-color: tomato;
+}
+
+.user-main input[type=submit]:active,
+.user-main input[type=reset]:active,
+.user-main button:active,
+.user-main .button:active {
+    transform: scale(1, 1);
+}
+
+.user-main .button {
+    padding: .4rem .4rem;
+    min-width: 7rem;
+    max-width: 7rem;
+    text-decoration: none;
+}
+
+.user-main .buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(5%, 1fr));
+    gap: .1rem;
+    align-items: flex-start;
+
+    * {
+        /* width: 25%; */
+        width: unset;
+    }
+}
+
+/* .user-main form .error-msg {
+    background-color: rgb(255, 0, 0, 0.2);
+    color: rgb(150, 0, 0);
+    border: 1px solid rgb(150, 0, 0);
+    padding: 5px 5px;
+    margin: 0 10px;
+    width: 89%;
+    text-align: center;
+} */
+
+
+@media (max-width:900px) {
+    .form-page-content {
+        display: flex;
+        flex-direction: column;
+    }
+    .form-page-content .form {
+        padding: 2rem;
+    }
+    .form-page-content > .image, .form-page-content .form {
+        width: unset;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

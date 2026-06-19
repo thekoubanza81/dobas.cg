@@ -1,0 +1,9 @@
+.user-main button {
+    background-color: var(--blue);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    padding: .4rem;
+}
+

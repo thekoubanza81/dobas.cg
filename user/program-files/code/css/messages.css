@@ -1,0 +1,14 @@
+.formular.messages {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.message {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px #ddd;
+    max-width: 30rem;
+    padding: 2rem;
+}
+

@@ -1,0 +1,132 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: .5% 2%;
+    border-bottom: 1px solid var(--blue);
+    border-radius: 0 0 10px 10px;
+    user-select: none;
+    margin: 0 0 20px 0;
+    background-color: white;
+}
+
+header > nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+header .logo > a {
+    font-weight: bolder;
+    color: var(--blue);
+    font-size: 2.5rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+header input[type=checkbox] {
+    display: none;
+}
+
+header menu {
+    display: flex;
+    flex-direction: row;
+}
+
+header .menu-item {
+    font-weight: bold;
+    color: black;
+    /* color: var(--blue); */
+    text-decoration: none;
+    padding: 0 0 5px 0;
+    margin: 0 7px;
+}
+
+header .menu-special-item {
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+header .signup-button {
+    background-color: var(--blue);
+    color: white;
+    border: 2px solid var(--blue);
+    /* border: 2px solid white; */
+}
+
+/* header .signup-button:hover {
+    background-color: white;
+    color: var(--blue);
+} */
+
+header .login-button {
+    color: var(--blue);
+    border: 2px solid var(--blue);
+}
+
+/* header .login-button:hover {
+    background-color: var(--blue);
+    color: white;
+} */
+
+header label {
+    font-size: 2.09rem;
+    font-weight: bold;
+    color: var(--blue);
+    background-color: white;
+    padding: 0px 2px;
+    border-radius: 5px;
+    /* border: 1px solid var(--blue); */
+}
+
+header .three-bars {
+    /* z-index: 999; */
+}
+
+header .cross-bars {
+    padding: 0 3px;
+    left: 2.01%;
+    display: none;
+}
+
+@media (min-width:900px) {
+    .menu-item:hover {
+        border-bottom: 2px solid var(--blue);
+    }
+    header label {
+        display: none;
+    }
+}
+
+
+@media (max-width:900px) {
+    header .menu {
+        background-color: white;
+        /* z-index: 8; */
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        height: 0;
+        clip-path: polygon(0, 0, 100%, 0, 100%, 0, 0, 0);
+        overflow: hidden;
+        transition: 0.19s linear;
+    }
+    header input[type=checkbox]:checked ~ .menu {
+        overflow: unset;
+        height: 100vh;
+        clip-path: polygon(0, 0, 100%, 0, 100%, 100%, 0, 100%);
+    }
+    header input[type=checkbox]:checked ~ .menu ~ label.three-bars ~ label.cross-bars {
+        display: block;
+        z-index: 999;
+    }
+}

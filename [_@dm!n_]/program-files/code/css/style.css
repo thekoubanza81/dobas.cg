@@ -1,0 +1,193 @@
+:root {
+    --blue: #007aac;
+    --black-bg: #121212;
+    --light-grey : #e0e0e0;
+    --medium-grey : #8a8a8a;
+    --dark-grey : #424242;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+    transition: all .2s ease;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--blue);
+    border-radius: 2px;
+    transition: all .2s ease;
+}
+
+::-webkit-scrollbar-track {
+    background-color: transparent;
+    border-radius: 2px;
+}
+
+/* ::-webkit-scrollbar-button {
+    background-color: var(--blue);
+    height: 4px;
+    width: 4px;
+    border-radius: 40%;
+    display: none;
+} */
+
+::-webkit-scrollbar-track-piece {
+    background-color: var(--light-grey);
+}
+
+::-webkit-file-upload-button {
+    background-color: var(--blue);
+    padding: 5px 15px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    transform: translateY(3px);
+}
+
+* {
+    /* z-index: 6; */
+    /* user-select: none; */
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+*::selection {
+    color: white;
+    background-color: var(--blue);
+    /* color: var(--blue);
+    background-color: white; */
+}
+
+body {
+    margin: 0;
+    border: 0;
+    background-color: whitesmoke;
+    font-family: 'Poppins', sans-serif;
+}
+
+.admin-main {
+    padding: 0 2% 3% 2%;
+}
+
+.actions > .window-message {
+    width: 95%;
+    height: 40px;
+    padding: 0;
+    margin: 0 2rem 1rem 2rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.actions > .window-message.success {
+    background-color: var(--blue);
+}
+
+.actions > .window-message.failure {
+    background-color: tomato;
+}
+
+.actions > .window-message > span {
+    padding: 0 10px;
+    color: white;
+}
+
+.actions > .window-message > span ~ span {
+    color: white;
+    font-weight: bold;
+    padding: 0 10px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    /* border: 3px solid white; */
+}
+
+.actions > .window-message span {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-main h4 {
+    font-size: 2rem;
+    text-align: center;
+    margin: 10px;
+    color: var(--blue);
+}
+
+.admin-main .flex {
+    display: flex;
+}
+
+.admin-main .flex > .left {
+    width: 50%;
+    /* overflow-x: scroll; */
+    overflow: scroll;
+}
+
+.admin-main .flex .right {
+    width: 50%;
+}
+
+.admin-main h5 {
+    font-size: 1.6rem;
+    color: var(--blue);
+    margin: 10px 0 5px 0;
+}
+
+.admin-main h6 {
+    font-size: 1.4rem;
+    color: var(--blue);
+}
+
+.admin-main .big-paragraph {
+    font-size: 1.2rem;
+    text-align: justify;
+}
+
+.admin-main .blue {
+    color: var(--blue);
+}
+
+.admin-main a {
+    text-decoration: none;
+    color: var(--blue);
+}
+
+.admin-main a:hover {
+    text-decoration: underline;
+}
+
+.admin-main .lists-table {
+    width: 100%;
+}
+
+@media (max-width:900px) {
+    .admin-main .flex {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .admin-main .flex > .left {
+        width: unset;
+        /* overflow-x: scroll; */
+        overflow: scroll;
+    }
+    .admin-main .flex .right {
+        width: unset;
+    }
+}
+
+@media (max-width:800px) {
+    .admin-main .big-paragraph {
+        font-size: 1rem;
+        text-align: justify;
+    }
+}
+
+@media (max-width:600px) {
+    .admin-main .big-paragraph {
+        font-size: .8rem;
+        text-align: justify;
+    }
+}

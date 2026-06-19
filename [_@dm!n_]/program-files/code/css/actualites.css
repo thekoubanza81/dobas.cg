@@ -1,0 +1,18 @@
+.news-main .news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.news-grid .news-box {
+    text-align: center;
+    font-weight: bold;
+    /* border: 1px solid #ddd; */
+    background-color: white;
+    box-shadow: 2px 2px 2px grey;
+    padding: 40px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+

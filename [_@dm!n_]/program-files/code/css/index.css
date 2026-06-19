@@ -1,0 +1,72 @@
+.index-main > .presentation {
+    display: flex;
+    gap: 20px;
+    /* border: 1px solid black; */
+}
+
+.index-main .presentation-img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.index-main > .presentation .presentation-text {
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* width: 100%; */
+}
+
+.index-main .presentation h4 {
+    color: var(--blue);
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bolder;
+    margin: 0 0 10px 0;
+}
+
+.index-main .presentation-text p {
+    text-align: justify;
+    font-size: 1.7rem;
+}
+
+@media (max-width:900px) {
+    .index-main .presentation {
+        display: flex;
+        flex-direction: column;
+    }
+    .index-main .presentation-img {
+        width: 100%;
+    }
+}
+
+@media (max-width:800px) {
+    .index-main .presentation h4 {
+        font-size: 2.4rem;
+    }
+
+    .index-main .presentation-text p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width:600px) {
+    .index-main .presentation h4 {
+        font-size: 2rem;
+    }
+
+    .index-main .presentation-text p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width:400px) {
+    .index-main .presentation h4 {
+        font-size: 1.8rem;
+    }
+
+    .index-main .presentation-text p {
+        font-size: 0.8rem;
+    }
+}

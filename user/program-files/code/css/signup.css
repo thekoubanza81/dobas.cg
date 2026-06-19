@@ -1,0 +1,28 @@
+.signup-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.user-main form {
+    text-align: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+.user-main form .lefter {
+    width: 100%;
+    text-align: left;
+    padding: 0 0 0 15px;
+}
+
+#show-password {
+    background: url('./program-files/images/icons/view.png');
+}
+
+.signup-main .lefter.advice {
+    color: var(--medium-grey);
+    font-size: 14px;
+    margin: 0;
+}

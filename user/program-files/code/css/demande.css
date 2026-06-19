@@ -1,0 +1,34 @@
+/* body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: whitesmoke;
+} */
+
+.bourse .before-submit > img {
+    box-sizing: border-box;
+    max-height: 500px;
+}
+
+/* .demand-main {
+    min-height: 100vh;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.demand-form {
+    background-color: white;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    box-shadow: var(--box-shadow);
+    padding: 2rem;
+    text-align: center;
+    width: 25rem;
+    margin: 10px;
+    box-shadow: 5px 5px 5px #ddd;
+} */

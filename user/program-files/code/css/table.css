@@ -1,0 +1,53 @@
+table {
+    border: 1px solid var(--dark-grey);
+    border-collapse: collapse;
+}
+
+th {
+    background-color: var(--blue);
+    color: white;
+    text-align: center;
+}
+
+th, tr, td {
+    min-height: 20px;
+}
+
+td {
+    min-height: 60px;
+    max-height: 100px;
+}
+
+th:not(:first-child), td:not(:first-child) {
+    min-width: 180px;
+}
+
+th:first-child, td:first-child, th.small-width, td.small-width {
+    min-width: 50px;
+    max-width: 50px;
+}
+
+.pencil {
+    font-size: 1.5rem;
+    color: var(--blue);
+    /* -moz-transform: scale(-1, 1);
+    -webkit-transform: scale(-1, 1);
+    -o-transform: scale(-1, 1);
+    -ms-transform: scale(-1, 1); */
+    transform: scale(-1, 1);
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+tr:nth-child(even)
+{
+    background-color: #ddd;
+    color: black;
+}
+
+thead, th, tbody, tr, td {
+    border: 1px solid var(--dark-grey);
+    border-collapse: collapse;
+}

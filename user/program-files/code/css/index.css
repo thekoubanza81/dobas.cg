@@ -1,0 +1,105 @@
+.user-main.index {
+    > .flex {
+        gap: 1rem;
+
+        > .left, .right {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: -3px -1px 5px #ddd;
+            padding: 1%;
+            height: auto;
+            
+            .middle {
+                b {
+                    color: var(--blue);
+                }
+            }
+
+            .call-to-action {
+                a {
+                    background: var(--blue);
+                    color: white;
+                    font-weight: bold;
+                    border-radius: 5px;
+                    padding: 5px;
+                    text-decoration: none;
+                }
+            }
+        }
+        > .left {
+            > .top {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 2rem;
+
+                svg {
+                width: 80px;
+                height: 80px;
+                color: var(--blue);
+                }
+                
+                p {
+                    font-weight: bold;
+                    font-size: 1.5rem;
+                    color: var(--blue);
+                }
+            }
+
+            > p {
+                font-weight: bold;
+                font-size: 1.5rem;
+            }
+            .middle {
+                > .progression-bar {
+                    background-color: #ddd;
+                    height: 25px;
+                    border-radius: 5px;
+
+                    > .progression {
+                        background-color: var(--blue);
+                        width: 10%;
+                        height: 25px;
+                        border-radius: 5px;
+                    }
+                }
+                p {
+                    span.complete {
+                        color: green;
+                    }
+                    span.incomplete {
+                        color: tomato;
+                    }
+                }
+            }
+        }
+        .right {
+            > p {
+                font-weight: bold;
+                font-size: 1.5rem;
+            }
+            .middle {
+                > .progression-bar {
+                    background-color: #ddd;
+                    height: 25px;
+                    border-radius: 5px;
+
+                    > .progression {
+                        background-color: var(--blue);
+                        width: 10%;
+                        height: 25px;
+                        border-radius: 5px;
+                    }
+                }
+                p {
+                    span.complete {
+                        color: green;
+                    }
+                    span.incomplete {
+                        color: tomato;
+                    }
+                }
+            }
+        }
+    }
+}

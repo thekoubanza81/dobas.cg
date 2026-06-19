@@ -1,0 +1,210 @@
+.formular {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formular form {
+    width: 100%;
+}
+
+.formular .form-lign {
+    /* display: flex; */
+    gap: 50px;
+}
+
+.form-page-content {
+    display: flex;
+    gap: 20px;
+    margin: 40px 0 0 0;
+    /* width: 100vw; */
+}
+
+.form-page-content .image {
+    width: 50%;
+}
+
+.form-page-content .img {
+    border-radius: 10px;
+    width: 100%;
+    /* height: 100%; */
+}
+
+.form-page-content .form {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 50%;
+}
+
+.signup-main, .login-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.admin-main form > .form-message {
+    width: 90%;
+    height: 40px;
+    padding: 0;
+    margin: 0 2rem 1rem 2rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.admin-main form > .form-message.success {
+    background-color: var(--blue);
+}
+
+.admin-main form > .form-message.failure {
+    background-color: tomato;
+}
+
+.admin-main .form-message > span {
+    padding: 0 10px;
+    color: white;
+}
+
+.admin-main .form-message > span ~ span {
+    color: white;
+    font-weight: bold;
+    padding: 0 10px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    /* border: 3px solid white; */
+}
+
+.admin-main form > .form-message span {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-main form {
+    /* text-align: center; */
+    padding: 0 2rem 0 2rem;
+    text-align: center;
+    max-width: 505.81px;
+    /* border: 1px solid black; */
+}
+
+.admin-main form .lefter {
+    width: 100%;
+    text-align: left;
+    padding: 0 0 0 15px;
+}
+
+.admin-main form .lefter.advice {
+    color: var(--medium-grey);
+}
+
+.admin-main input[type=text],
+.admin-main input[type=tel],
+.admin-main input[type=email],
+.admin-main input[type=password],
+.admin-main input[type=file],
+.admin-main input[type=date],
+.admin-main input[type=time],
+.admin-main input[type=datetime],
+.admin-main input[type=number],
+select,
+textarea {
+    min-height: 30px;
+    background-color: white;
+    border: none;
+    border-bottom: 2px solid var(--medium-grey);
+    padding: 5px 5px;
+    width: 92%;
+    margin: 4px 0 15px 0;
+    font-weight: sans-serif;
+    outline: none;
+}
+
+textarea, input[name=answer], .big-input {
+    min-height: 300px;
+}
+
+select {
+    height: 40px;
+    /* margin: 0; */
+    color: var(--medium-grey);
+}
+
+select option {
+    margin: 5px 0 5px 0;
+    color: black;
+    height: 30px;
+}
+
+option[value=""][disabled] {
+    display: none;
+    color: var(--medium-grey);
+}
+
+select option:hover {
+    background-color: var(--blue);
+    color: var(--medium-grey);
+}
+
+select option:not(:last-child) {
+    border-bottom: 1px solid var(--medium-grey);
+}
+
+.admin-main input[type=submit],
+.admin-main input[type=reset] {
+    background-color: var(--blue);
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    min-width: 92%;
+    min-width: 31%;
+}
+
+.admin-main input[name=update] {
+    background-color: var(--medium-grey);
+    color: white;
+}
+
+.admin-main input[name=delete] {
+    background-color: tomato;
+}
+
+.admin-main input[type=submit]:active,
+.admin-main input[type=reset]:active {
+    transform: translate(1px, 1px);
+}
+
+/* .admin-main form .error-msg {
+    background-color: rgb(255, 0, 0, 0.2);
+    color: rgb(150, 0, 0);
+    border: 1px solid rgb(150, 0, 0);
+    padding: 5px 5px;
+    margin: 0 10px;
+    width: 89%;
+    text-align: center;
+} */
+
+
+@media (max-width:900px) {
+    .form-page-content {
+        display: flex;
+        flex-direction: column;
+    }
+    .form-page-content .form {
+        padding: 2rem;
+    }
+    .form-page-content > .image, .form-page-content .form {
+        width: unset;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
